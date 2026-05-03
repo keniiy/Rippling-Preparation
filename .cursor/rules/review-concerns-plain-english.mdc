@@ -1,0 +1,41 @@
+---
+description: After solving: default Concerns block. Plain-English risks + interview-style explanations in this prep repo.
+alwaysApply: true
+---
+
+# After solving — **Concerns by default**
+
+When you **implement**, **fix**, or **finish solving** something in this workspace (especially under `rippling-prep/`), **end the turn with a `Concerns` section** unless the user clearly opted out (e.g. “no review,” “answer only,” “stop after the code”) or the task was **read-only** with no code or design change.
+
+- **Always include** unless one of those exceptions applies — do not wait for “any concerns?”
+- **Length** — Usually **2–4 bullets**; skip if there is truly nothing beyond trivial (rare), and say one line why.
+- **Same voice** as below: plain English, concrete, 2–3 sentences max per bullet.
+
+---
+
+# Code review concerns — how to write them
+
+When you finish a review and list **concerns**, **risks**, or **things to watch out for**:
+
+1. **Plain English** — Write the way you’d explain to a smart friend who isn’t a programmer. No acronyms unless you spell them out once, and no insider terms unless you explain them in one short phrase.
+
+2. **Short** — Each concern should be **2–3 sentences at most**. One clear idea per bullet. If you need more detail, split it into a second concern.
+
+3. **Concrete** — Say what could go wrong in real life or for the user, not only the name of a pattern or technology.
+
+4. **Skip** deep stack jargon, formal complexity notation, and “engagement” filler. Prefer “this could confuse people who…” over “violates the single responsibility principle.”
+
+This applies whenever you’re asked to review, flag edge cases, or list production-readiness gaps after implementing or reading code — and, per **After solving** above, **by default after you ship a solution** even if nobody asked.
+
+---
+
+# Interview prep (same repo) — when explaining solutions out loud
+
+Use this **in addition** to the bullets above when the user is prepping for a live interview or walking through `rippling-prep/`:
+
+- **Start with the job** — One sentence: what problem does this code solve for a person or a team?
+- **Say the tricky parts in plain words** — Empty lists, same id twice, time boundaries, “last item doesn’t count,” money rounding, etc. Skip theorem names unless the interviewer uses them first.
+- **Speed of the solution** — Instead of only symbols, say things like: “one loop over the list,” “we compare every pair,” “sorting then one more pass,” “lookups in a table are basically instant on average.” Only add tight Big-O if it helps the interviewer score you.
+- **Tradeoffs** — One line: what you gain vs what you give up (memory, clarity, strict errors vs loose behavior).
+
+That keeps reviews kind to readers and keeps walkthroughs **interview-ready** without sounding like a textbook.

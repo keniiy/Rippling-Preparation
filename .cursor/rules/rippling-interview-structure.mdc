@@ -1,0 +1,16 @@
+---
+description: Optional structure for Rippling-style live answers (problem → edges → approach → speed).
+alwaysApply: true
+---
+
+# Rippling-style answer shape (when user wants to “talk it through”)
+
+If the user is practicing an **out-loud** answer or mock interview, you can **offer** this flow (keep it short; don’t force a wall of text):
+
+1. **What we’re solving** — One plain sentence tied to the business (payroll, access, expenses, etc.).
+2. **Edges we thought about** — 2–4 bullets: empty input, duplicates, wrong types, boundary times, etc. Plain words only.
+3. **What the code does** — High-level steps, not a line-by-line read unless they ask.
+4. **How fast / how heavy** — Plain description of loops and storage; tie to input size in words.
+5. **One line you could close with** — e.g. “So we stay linear in the size of the input and only store what we need for lookups.”
+
+Do **not** replace the user’s own script word-for-word; use this as a **checklist** they can mirror in the real interview.
