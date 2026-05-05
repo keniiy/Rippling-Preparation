@@ -2,7 +2,7 @@
   "name": "rippling-prep",
   "private": true,
   "scripts": {
-    "test": "npx tsx --test 10-travel-system/travel-system.test.ts 12-credit-rule-system/credit-rule-system.test.ts 13-employee-access-manager/access-manager.test.ts 14-idempotent-payroll-processor/payroll-processor.test.ts 15-org-chart-depth/org-depth.test.ts",
+    "test": "npx tsx --test 10-travel-system/travel-system.test.ts 12-credit-rule-system/credit-rule-system.test.ts 13-employee-access-manager/access-manager.test.ts 14-idempotent-payroll-processor/payroll-processor.test.ts 15-org-chart-depth/org-depth.test.ts 16-food-delivery/food-delivery.test.ts",
     "demo:travel": "npx tsx 10-travel-system/travel-system.demo.ts"
   },
   "devDependencies": {
